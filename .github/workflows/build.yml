@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o csontmezo_v4.zip
+      - run: unzip -o "$(ls csontmezo_v*.zip | sort -V | tail -1)"
       - uses: actions/setup-node@v4
         with:
           node-version: 20
